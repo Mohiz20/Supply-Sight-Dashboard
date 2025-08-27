@@ -1,0 +1,31 @@
+// Type definitions for the SupplySight application
+
+export interface Product {
+  id: string;
+  name: string;
+  sku: string;
+  warehouse: string;
+  stock: number;
+  demand: number;
+}
+
+export interface Warehouse {
+  code: string;
+  name: string;
+  city: string;
+  country: string;
+}
+
+export interface KPI {
+  date: string;
+  stock: number;
+  demand: number;
+}
+
+export type ProductStatus = 'Healthy' | 'Low' | 'Critical';
+
+export interface FilterState {
+  search: string;
+  status: string;
+  warehouse: string;
+}

@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+/* Small helpers */
+.badge {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium;
+}
+.badge-healthy { @apply bg-green-100 text-green-700; }
+.badge-low { @apply bg-yellow-100 text-yellow-700; }
+.badge-critical { @apply bg-red-100 text-red-700; }
+
+.table-row-critical { @apply bg-red-50; }
+.drawer-overlay { @apply fixed inset-0 bg-black/30; }
+.drawer-panel { @apply fixed right-0 top-0 h-full w-full sm:w-[420px] bg-white shadow-xl p-6 overflow-y-auto; }
