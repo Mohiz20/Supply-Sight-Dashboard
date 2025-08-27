@@ -3,7 +3,7 @@
 This is my take-home solution for the SupplySight dashboard challenge. It includes both the frontend (React + Vite + Tailwind) and a simple Node.js GraphQL server (using GraphQL Yoga) to mock the backend.
 
 ## How to run it
-
+- Note: Use node v22 for better setup
 ### 1. Start the backend server
 
 ```
